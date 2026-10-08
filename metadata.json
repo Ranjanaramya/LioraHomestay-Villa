@@ -1,0 +1,6 @@
+{
+  "name": "Liora Homestay & Villa Galle - Tropical Island Getaway Sri Lanka",
+  "description": "A peaceful tropical stay in Galle, just 700m from Pitiwella Beach. Featuring lush garden pergola, comfortable air-conditioned suites, authentic daily breakfast, and warm Sri Lankan hospitality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
